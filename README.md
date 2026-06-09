@@ -41,15 +41,14 @@ This landing page requires zero build steps or dependencies. To view or edit it 
 ## 📦 Deployment
 
 This project is completely static and can be deployed directly to platforms like:
-- [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
+- [GitHub Pages](https://github.com/Heshan01/Offline-Studio/tree/main)
+- [Vercel](https://offlinestudio.vercel.app/)
 
 Simply connect your repository to one of these platforms, and it will automatically deploy the `index.html` as the root entry point.
 
 ## 🔗 Links
 
-- **Main Application Repository**: [Offline Studio on GitHub](https://github.com/Heshan01/Offline-Studio)
+- **Main Application Repository**: [Offline Studio on GitHub](https://github.com/Heshan01/Offline-Studio/tree/main)
 
 ## 📄 License
 
